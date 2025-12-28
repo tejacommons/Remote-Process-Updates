@@ -1,0 +1,4 @@
+This the main pipeline of daily workflow, where we are going to update everything here on day to day basis, 
+
+Managers,Team-leads, Shift-Leads,Agents are inculded
+
